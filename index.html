@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خزمەتگوزاری زیرەک</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Naskh Arabic', serif;
+    background: linear-gradient(135deg, #0f0f14 0%, #1a1a2e 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .card {
+    background: #1e1e30;
+    border-radius: 24px;
+    padding: 36px 28px;
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid #6366f125;
+    box-shadow: 0 20px 60px #00000060;
+  }
+
+  .logo {
+    width: 64px; height: 64px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 30px #6366f155;
+  }
+
+  h1 {
+    text-align: center;
+    color: #f0eeff;
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 28px;
+    line-height: 1.6;
+  }
+
+  .services {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+
+  .service-tag {
+    background: #6366f115;
+    border: 1px solid #6366f130;
+    color: #a5b4fc;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+  }
+
+  .field {
+    margin-bottom: 16px;
+  }
+
+  label {
+    display: block;
+    color: #a5b4fc;
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  input, textarea, select {
+    width: 100%;
+    background: #0f0f1a;
+    border: 1px solid #6366f125;
+    border-radius: 12px;
+    padding: 13px 16px;
+    color: #e8e6f0;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: border 0.2s;
+    direction: rtl;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    border-color: #6366f1;
+  }
+
+  textarea {
+    resize: none;
+    height: 110px;
+    line-height: 1.7;
+  }
+
+  select option {
+    background: #1e1e30;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    box-shadow: 0 4px 20px #6366f140;
+    transition: opacity 0.2s;
+  }
+
+  .btn:hover { opacity: 0.9; }
+
+  .success {
+    display: none;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .success .icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+  }
+
+  .success h2 {
+    color: #22c55e;
+    margin-bottom: 8px;
+  }
+
+  .success p {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #374151;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="logo">✦</div>
+  <h1>خزمەتگوزاری زیرەک</h1>
+  <p class="subtitle">پرسیارەکەت بنێرە، بەزووترین کات وەڵامت دەدرێتەوە</p>
+
+  <div class="services">
+    <span class="service-tag">📄 سیمینار</span>
+    <span class="service-tag">📊 ڕاپۆرت</span>
+    <span class="service-tag">💻 تەکنەلۆژیا</span>
+  </div>
+
+  <form id="contactForm" action="https://formspree.io/f/xyklgvoq" method="POST">
+
+    <div class="field">
+      <label>ناوت چییە؟</label>
+      <input type="text" name="name" placeholder="ناوی تەواو" required>
+    </div>
+
+    <div class="field">
+      <label>ژمارەی تێلەفۆن یان ئیمەیل</label>
+      <input type="text" name="contact" placeholder="بۆ پەیوەندی کردنت" required>
+    </div>
+
+    <div class="field">
+      <label>جۆری خزمەت</label>
+      <select name="service">
+        <option value="">هەڵبژێرە...</option>
+        <option value="سیمینار">📄 یارمەتی لە سیمینار</option>
+        <option value="ڕاپۆرت">📊 دروستکردنی ڕاپۆرت</option>
+        <option value="تەکنەلۆژیا">💻 خزمەتگوزاری تەکنەلۆژیا</option>
+        <option value="دیکە">🔹 دیکە</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>پرسیار یان داواکاریەکەت</label>
+      <textarea name="message" placeholder="بە تەواوی بنووسە چی پێویستتە..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn">📨 نێردن</button>
+  </form>
+
+  <div class="success" id="successMsg">
+    <div class="icon">✅</div>
+    <h2>نێردرا!</h2>
+    <p>پەیامەکەت وەرگیرا.<br>بەزووترین کات وەڵامت دەدرێتەوە.</p>
+  </div>
+
+  <div class="footer">خزمەتگوزاری زیرەک © ٢٠٢٦</div>
+</div>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const data = new FormData(form);
+
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (res.ok) {
+        form.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+      }
+    } catch(err) {
+      alert('کێشەیەک هەیە، دووبارە هەوڵبدەوە.');
+    }
+  });
+</script>
+
+</body>
+</html>
